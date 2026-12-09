@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aimar Alejandro Santana · CV</title>
+<meta name="description" content="Aimar Alejandro Santana, estudiante de 4º de Ciencia e Ingeniería de Datos en la ULPGC. Ingeniería de datos, desarrollo full-stack y machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#f5f8f6,#0c120f);--card:light-dark(#ffffff,#141c18);--ink:light-dark(#0f1f17,#e4efe8);
+  --mute:light-dark(#4f6358,#9fb3a7);--band:light-dark(#0d3324,#0a2619);--band2:light-dark(#1f6b47,#164d34);
+  --soft:light-dark(#e4f2ea,#18271f);--acc:light-dark(#18794e,#4cc38a);--line:light-dark(#d9e5dd,#26352d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+h2{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+html:not([lang=en]) [data-l=en],html[lang=en] [data-l=es]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* cabecera */
+.top{background:linear-gradient(120deg,var(--band),var(--band2));height:clamp(120px,17vw,180px);position:relative}
+.lang{position:absolute;top:16px;right:max(5vw,16px);display:flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;color:#fff;font:700 13px Manrope,sans-serif;padding:7px 14px;min-height:20px}
+.lang button[aria-pressed=true]{background:#fff;color:#0d3324}
+.hero{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,5vw,60px);margin-top:calc(-1 * clamp(80px,11vw,115px));align-items:end}
+.photo{border-radius:16px;overflow:hidden;aspect-ratio:2/3;background:var(--soft);border:4px solid var(--card);box-shadow:0 20px 44px -20px rgba(10,50,30,.5);animation:rise .7s ease-out both}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.id{align-self:start;padding-top:calc(clamp(80px,11vw,115px) + clamp(22px,3vw,34px))}
+.id h1{font-size:clamp(34px,5.2vw,54px);line-height:1.05;font-weight:800;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
+.id .role{font-size:clamp(17px,2vw,19.5px);font-weight:500;color:var(--mute);margin:0 0 22px;max-width:38em}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.btn svg{width:18px;height:18px;flex:none;fill:currentColor}
+.btn.primary{background:var(--acc);color:light-dark(#fff,#06140d);border-color:var(--acc)}
+.btn:hover{border-color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{font-size:13.5px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--soft);color:var(--ink)}
+@media(max-width:700px){.hero{grid-template-columns:1fr;margin-top:-90px}.photo{max-width:220px}.id{padding-top:4px}}
+
+/* cuerpo */
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);padding-block:clamp(36px,6vw,72px)}
+.col{display:grid;gap:clamp(28px,4vw,44px);align-content:start}
+section p{margin:0 0 12px;max-width:68ch}
+.item{margin:0 0 18px}.item:last-child{margin-bottom:0}
+.item h3{font-size:16.5px;font-weight:800;margin:0 0 2px;line-height:1.35}
+.item .meta{font-size:14.5px;color:var(--mute);font-weight:600;margin:0 0 6px}
+.item p{margin:0}
+.proj{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.proj .kind{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.04em;color:var(--mute);margin-bottom:4px;text-transform:uppercase}
+.proj .stack{font-size:13.5px;color:var(--mute);font-weight:600;margin-top:8px}
+.proj a{font-weight:700;font-size:15px;display:inline-flex;align-items:center;min-height:40px;gap:6px}
+.skill{margin:0 0 14px}.skill b{display:block;font-weight:800;font-size:15px}.skill span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+footer{background:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-set="es" aria-pressed="true">ES</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+
+<header class="wrap hero">
+  <div class="photo"><img src="foto.jpg" alt="Foto de Aimar Alejandro Santana" width="520" height="780"></div>
+  <div class="id">
+    <h1>Aimar Alejandro Santana</h1>
+    <p class="role" data-l="es">Estudiante de 4º de Ciencia e Ingeniería de Datos en la ULPGC. Ingeniería de datos, desarrollo full-stack y machine learning.</p>
+    <p class="role" data-l="en">4th-year Data Science &amp; Engineering student at ULPGC. Data engineering, full-stack development and machine learning.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:aimarsaal@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.5 7v.1L12 12.3l7.5-5.2V7L12 12.2Z"/></svg>aimarsaal@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/aimar-alejandro-64aa542bb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5Z"/></svg>LinkedIn</a>
+      <a class="btn" href="https://github.com/aimarsantana" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
+    </div>
+    <div class="tags">
+      <span>Python</span><span>SQL</span><span>Java</span><span>Next.js · TypeScript</span><span>PyTorch</span><span>Git</span><span data-l="es">Inglés B2</span><span data-l="en">English B2</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap grid">
+  <div class="col">
+    <section>
+      <h2><span data-l="es">Sobre mí</span><span data-l="en">About me</span></h2>
+      <div data-l="es">
+        <p>Estudiante de 4º curso del Grado en Ciencia e Ingeniería de Datos en la ULPGC, con una estancia Erasmus en la AGH University of Science and Technology (Cracovia). Trabajo con Python, SQL y Java en proyectos completos, desde la ingesta de datos hasta su almacenamiento, análisis y presentación en una web.</p>
+        <p>Me interesan la ingeniería de datos, el desarrollo de aplicaciones y la inteligencia artificial aplicada. Fuera de clase construyo mis propios proyectos, como Reelmate.</p>
+        <p>Estoy acostumbrado a trabajar en equipo con Git y GitHub, y busco unas prácticas donde aportar y seguir aprendiendo con proyectos reales.</p>
+      </div>
+      <div data-l="en">
+        <p>Fourth-year student of the Bachelor's Degree in Data Science and Engineering at ULPGC, with an Erasmus exchange at AGH University of Science and Technology (Kraków). I use Python, SQL and Java in end-to-end projects, from data ingestion to storage, analysis and a web front end.</p>
+        <p>I'm interested in data engineering, application development and applied AI. Outside class I build my own projects, such as Reelmate.</p>
+        <p>I'm used to working in teams with Git and GitHub, and I'm looking for an internship where I can contribute and keep learning on real-world projects.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span data-l="es">Proyectos destacados</span><span data-l="en">Featured projects</span></h2>
+
+      <article class="proj">
+        <span class="kind" data-l="es">Proyecto personal</span><span class="kind" data-l="en">Personal project</span>
+        <div class="item"><h3>Reelmate</h3>
+          <p data-l="es">Web que construye tu «ADN cinéfilo» a partir de tus valoraciones de Letterboxd: directores, géneros, décadas y países favoritos, comparación con la media de TMDB y una ficha para compartir. Incluye un modelo que predice la nota que le darías a una película. Los datos se procesan en el navegador, sin guardarse en ningún servidor.</p>
+          <p data-l="en">Web app that builds your "Film DNA" from your Letterboxd ratings: favourite directors, genres, decades and countries, how you compare with the TMDB crowd, and a shareable card. It includes a model that predicts the rating you would give a film. Data is processed in the browser and never stored on a server.</p>
+          <p class="stack">Next.js · TypeScript · Tailwind · Python · TMDB API</p></div>
+        <a href="https://github.com/aimarsantana/reelmate" target="_blank" rel="noopener"><span data-l="es">Ver en GitHub →</span><span data-l="en">View on GitHub →</span></a>
+      </article>
+
+      <article class="proj">
+        <span class="kind" data-l="es">Proyecto académico · en pareja</span><span class="kind" data-l="en">Academic project · pair</span>
+        <div class="item"><h3>Simpsons CNN</h3>
+          <p data-l="es">Clasificador de personajes de Los Simpson con redes neuronales convolucionales: preparación del dataset, entrenamiento y evaluación del modelo.</p>
+          <p data-l="en">Simpsons character classifier using convolutional neural networks: dataset preparation, training and model evaluation.</p>
+          <p class="stack">PyTorch · Python · Jupyter</p></div>
+        <a href="https://github.com/aa2-simpsons/simpsons-cnn" target="_blank" rel="noopener"><span data-l="es">Ver en GitHub →</span><span data-l="en">View on GitHub →</span></a>
+      </article>
+
+      <article class="proj">
+        <span class="kind" data-l="es">Proyecto académico · equipo de tres</span><span class="kind" data-l="en">Academic project · team of three</span>
+        <div class="item"><h3 data-l="es">Buscador desde cero</h3><h3 data-l="en">Search engine from scratch</h3>
+          <p data-l="es">Motor de búsqueda sobre un corpus de libros implementado en Python, Java y C++ para comparar rendimiento entre lenguajes, con SQLite como almacén del índice. Me encargo de la parte en Python.</p>
+          <p data-l="en">Search engine over a book corpus implemented in Python, Java and C++ to compare performance across languages, with SQLite storing the index. I built the Python part.</p>
+          <p class="stack">Python · SQLite · Big Data</p></div>
+        <a href="https://github.com/TheScratchers/stage_1" target="_blank" rel="noopener"><span data-l="es">Ver en GitHub →</span><span data-l="en">View on GitHub →</span></a>
+      </article>
+
+    </section>
+  </div>
+
+  <div class="col">
+    <section>
+      <h2><span data-l="es">Formación académica</span><span data-l="en">Education</span></h2>
+      <div class="item"><h3 data-l="es">Grado en Ciencia e Ingeniería de Datos</h3><h3 data-l="en">BSc in Data Science and Engineering</h3>
+        <p class="meta"><span data-l="es">Universidad de Las Palmas de Gran Canaria (ULPGC) · 2023 – 2027</span><span data-l="en">University of Las Palmas de Gran Canaria (ULPGC) · 2023 – 2027</span></p></div>
+      <div class="item"><h3 data-l="es">Estancia Erasmus</h3><h3 data-l="en">Erasmus exchange</h3>
+        <p class="meta"><span data-l="es">AGH University of Science and Technology, Cracovia (Polonia) · 2025 – 2026</span><span data-l="en">AGH University of Science and Technology, Kraków (Poland) · 2025 – 2026</span></p></div>
+      <div class="item"><h3 data-l="es">Bachillerato</h3><h3 data-l="en">High school (Bachillerato)</h3>
+        <p class="meta">IES José Arencibia Gil, Telde · 2021 – 2023</p></div>
+    </section>
+
+    <section>
+      <h2><span data-l="es">Competencias</span><span data-l="en">Skills</span></h2>
+      <div class="skill"><b data-l="es">Programación</b><b data-l="en">Programming</b><span>Python, Java, C, C++, SQL, JavaScript / TypeScript, HTML/CSS, R</span></div>
+      <div class="skill"><b data-l="es">Datos y ML</b><b data-l="en">Data &amp; ML</b><span>Pandas, NumPy, Jupyter, PyTorch, OpenCV</span></div>
+      <div class="skill"><b data-l="es">Bases de datos</b><b data-l="en">Databases</b><span>SQLite, MongoDB</span></div>
+      <div class="skill"><b>Web</b><span>Next.js, React, Tailwind, Vercel</span></div>
+      <div class="skill"><b data-l="es">Herramientas</b><b data-l="en">Tools</b><span>Git, GitHub, VS Code, Anaconda, Linux</span></div>
+    </section>
+
+    <section>
+      <h2><span data-l="es">Idiomas</span><span data-l="en">Languages</span></h2>
+      <div class="item"><h3 data-l="es">Español</h3><h3 data-l="en">Spanish</h3><p class="meta"><span data-l="es">Nativo</span><span data-l="en">Native</span></p></div>
+      <div class="item"><h3 data-l="es">Inglés · B2</h3><h3 data-l="en">English · B2</h3><p class="meta"><span data-l="es">Certificado Oxford Test of English (2023)</span><span data-l="en">Oxford Test of English certificate (2023)</span></p></div>
+      <div class="item"><h3 data-l="es">Alemán · A2</h3><h3 data-l="en">German · A2</h3></div>
+    </section>
+
+    <section>
+      <h2><span data-l="es">Contacto</span><span data-l="en">Contact</span></h2>
+      <div class="item"><p><b>Email:</b> <a href="mailto:aimarsaal@gmail.com">aimarsaal@gmail.com</a></p></div>
+      <div class="item"><p><b data-l="es">Teléfono:</b><b data-l="en">Phone:</b> <a href="tel:+34681116026">+34 681 11 60 26</a></p></div>
+      <div class="item"><p><b data-l="es">Ubicación:</b><b data-l="en">Location:</b> Telde, Gran Canaria</p></div>
+      <div class="item"><p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/aimar-alejandro-64aa542bb" target="_blank" rel="noopener">aimar-alejandro</a></p></div>
+      <div class="item"><p><b>GitHub:</b> <a href="https://github.com/aimarsantana" target="_blank" rel="noopener">aimarsantana</a></p></div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap"><span>Aimar Alejandro Santana · <span data-l="es">Ciencia e Ingeniería de Datos</span><span data-l="en">Data Science &amp; Engineering</span></span><span>Telde, Gran Canaria</span></div></footer>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.lang button');
+  function set(l){
+    document.documentElement.lang=l;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+    document.title=l==='en'?'Aimar Alejandro Santana · Resume':'Aimar Alejandro Santana · CV';
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  set(q==='en'||q==='es'?q:(saved||'es'));
+})();
+</script>
+</body>
+</html>
